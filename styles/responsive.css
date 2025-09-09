@@ -1,0 +1,16 @@
+@media(width>=375px){
+    footer{
+        padding: 50px  10% 45px;
+
+        .box-logo-social{
+
+            p{
+                max-width: 445px;
+            }
+        }
+
+        .nav{
+            justify-content: space-between;
+        }
+    }
+}
